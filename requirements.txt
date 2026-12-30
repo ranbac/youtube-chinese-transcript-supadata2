@@ -1,0 +1,2 @@
+supadata
+python-dotenv
