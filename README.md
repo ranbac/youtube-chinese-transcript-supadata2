@@ -2,6 +2,8 @@
 
 A Python CLI tool built with the [Supadata Python SDK](https://supadata.ai/r/X2MN0MC0) that extracts YouTube transcripts into both timestamped JSON (`transcript.json`) and clean plain text (`transcript.txt`). Designed for Chinese (`zh`) study workflows—such as synced players, subtitle review, and HSK vocabulary extraction—while supporting any language code available on YouTube.
 
+https://supadata.ai/r/X2MN0MC0
+
 ## Installation
 
 1. Clone this repository:
